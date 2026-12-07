@@ -1,0 +1,2 @@
+phase0/genesis.py -text
+phase0/first_run/** -text

@@ -1,0 +1,177 @@
+{
+  "seed": 17,
+  "requested_steps": 480,
+  "python": "3.12.10",
+  "numpy": "2.2.6",
+  "source_sha256": "e0a3e9e3a7134aea54847045c601be7ebf070f9a0fde52884bec91f287760207",
+  "runs": [
+    {
+      "condition": "developing",
+      "genome": {
+        "neurons": 128,
+        "degree": 12,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "0ab37804a3fd757c833ced4ff05c8173cd25075f86bd0b6812e233a3ce4106a8",
+      "final_network": "f0a545a097e94c4797fbf959ea6c3b2e31c0bce92057a5dc27044f745fdc65ef",
+      "ticks": 480,
+      "energy": 0.978136212416618,
+      "grown": 160,
+      "pruned": 160,
+      "mean_abs_weight_change_same_target": 0.08470019206259147,
+      "trace": "d12_developing.csv",
+      "trace_sha256": "25e0e32445e59486835b90468a906546f76c267477730015c4c31a48fb581a0e"
+    },
+    {
+      "condition": "fixed_topology",
+      "genome": {
+        "neurons": 128,
+        "degree": 12,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "0ab37804a3fd757c833ced4ff05c8173cd25075f86bd0b6812e233a3ce4106a8",
+      "final_network": "45a2c29d4b982e1e852c04d764113c7055c8249ce15831fa1b26f49511258b4e",
+      "ticks": 480,
+      "energy": 0.9717169157905354,
+      "grown": 0,
+      "pruned": 0,
+      "mean_abs_weight_change_same_target": 0.07822346207380726,
+      "trace": "d12_fixed_topology.csv",
+      "trace_sha256": "649759731a06e70accb2f04743be34d599ac8dd040d904ac5040b1ad5f7666da"
+    },
+    {
+      "condition": "structure_only",
+      "genome": {
+        "neurons": 128,
+        "degree": 12,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "0ab37804a3fd757c833ced4ff05c8173cd25075f86bd0b6812e233a3ce4106a8",
+      "final_network": "a6597c5eea2c21f6396ab3985401ee1897c5151a995692c5cb3216486740473b",
+      "ticks": 480,
+      "energy": 1.0,
+      "grown": 160,
+      "pruned": 160,
+      "mean_abs_weight_change_same_target": 0.0,
+      "trace": "d12_structure_only.csv",
+      "trace_sha256": "8561d6b1ae1a0e70fd25645367c8c33af1f31954107b715f234bf4d953dce59b"
+    },
+    {
+      "condition": "frozen",
+      "genome": {
+        "neurons": 128,
+        "degree": 12,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "0ab37804a3fd757c833ced4ff05c8173cd25075f86bd0b6812e233a3ce4106a8",
+      "final_network": "0ab37804a3fd757c833ced4ff05c8173cd25075f86bd0b6812e233a3ce4106a8",
+      "ticks": 480,
+      "energy": 1.0,
+      "grown": 0,
+      "pruned": 0,
+      "mean_abs_weight_change_same_target": 0.0,
+      "trace": "d12_frozen.csv",
+      "trace_sha256": "c12a80a7dd04dd20ac6c9d4fe242d0bff684281c5e1158374d31b56009253ce5"
+    },
+    {
+      "condition": "developing",
+      "genome": {
+        "neurons": 128,
+        "degree": 64,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "028dd53634afca6866bcc505e50f6657fad94fafb55abd6e17da0c4c6a6376d8",
+      "final_network": "48e86c7cf676430e6572dbea292f782163ca6a6005eb4ebbddae39547051f63c",
+      "ticks": 480,
+      "energy": 0.4187968899005624,
+      "grown": 160,
+      "pruned": 160,
+      "mean_abs_weight_change_same_target": 0.04617894706066219,
+      "trace": "d64_developing.csv",
+      "trace_sha256": "e8d5ad4ffa724537803ef4ea8c5cc38aa1019339c81bdb16159969f253df58ba"
+    },
+    {
+      "condition": "fixed_topology",
+      "genome": {
+        "neurons": 128,
+        "degree": 64,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "028dd53634afca6866bcc505e50f6657fad94fafb55abd6e17da0c4c6a6376d8",
+      "final_network": "3268810fc1e841db13b483049a857b63e76a875ebe7624a0f3b4f52df0c57c8b",
+      "ticks": 480,
+      "energy": 0.43434585210436527,
+      "grown": 0,
+      "pruned": 0,
+      "mean_abs_weight_change_same_target": 0.043818505776756445,
+      "trace": "d64_fixed_topology.csv",
+      "trace_sha256": "5d5f76b456068a908a4fda17d8a1fed09d2d63bdec4ad42a01825c49b8a329e1"
+    },
+    {
+      "condition": "structure_only",
+      "genome": {
+        "neurons": 128,
+        "degree": 64,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "028dd53634afca6866bcc505e50f6657fad94fafb55abd6e17da0c4c6a6376d8",
+      "final_network": "0e4213f64c701a2a8141169a54930accef5f61bead188656a932dbd49979bcbb",
+      "ticks": 480,
+      "energy": 0.46972829875265865,
+      "grown": 160,
+      "pruned": 160,
+      "mean_abs_weight_change_same_target": 0.0,
+      "trace": "d64_structure_only.csv",
+      "trace_sha256": "2bc889dcab25b3250df485fada64a87b0d8786d0bf8db187169921eeb68c5538"
+    },
+    {
+      "condition": "frozen",
+      "genome": {
+        "neurons": 128,
+        "degree": 64,
+        "leak": 0.35,
+        "noise": 0.18,
+        "learning_rate": 0.014,
+        "turnover_period": 24,
+        "growth_threshold": 0.15
+      },
+      "initial_network": "028dd53634afca6866bcc505e50f6657fad94fafb55abd6e17da0c4c6a6376d8",
+      "final_network": "028dd53634afca6866bcc505e50f6657fad94fafb55abd6e17da0c4c6a6376d8",
+      "ticks": 480,
+      "energy": 0.4810182988802016,
+      "grown": 0,
+      "pruned": 0,
+      "mean_abs_weight_change_same_target": 0.0,
+      "trace": "d64_frozen.csv",
+      "trace_sha256": "39638b2e9090db372917a48917166edb90518eb447bb7d979f9bbcb888f60b16"
+    }
+  ]
+}
