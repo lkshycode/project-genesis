@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the specific repository revision used."
+title: "Project GENESIS"
+type: software
+authors:
+  - given-names: Lakshay
+    family-names: Goel
