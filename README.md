@@ -4,9 +4,11 @@
 
 GENESIS starts with seeded initial conditions and explicit developmental rules. The initial design uses no pretrained weights, human training datasets or language inputs. The initial conditions and update rules are researcher-specified priors.
 
-## Day 0 status
+## Research status
 
 Phase 0 is a completed, reproducible single-seed pilot of a simulated organism. All eight traces and the manifest matched a fresh replay byte for byte. The retention experiment is proposed. See the [evidence register](research/findings/README.md) for observations and limits.
+
+The dense-network intake comparison was inconclusive on 64 fresh seeds. The [replication protocol and command](experiments/protocols/003.md) and [results](experiments/results/003/summary.csv) are available locally.
 
 ## Run locally
 

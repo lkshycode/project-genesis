@@ -1,2 +1,10 @@
 phase0/genesis.py -text
 phase0/first_run/** -text
+phase0/assay.py -text
+phase0/calibrated_transfer.py -text
+phase0/calibration_assay.py -text
+phase0/habitat_assay.py -text
+phase0/weight_assay.py -text
+phase0/replicate_intake.py -text
+experiments/protocols/003.md -text
+experiments/results/003/** -text

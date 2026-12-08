@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08
+
+- Added the held-out replication of the dense-network intake result, including the fixed protocol, archived assay implementation, probe records and analysis. The fresh-seed result was inconclusive.
+
 ## 2026-12-07
 
 - Added the research framing, literature notes, evidence register and proposed Experiment 002.
