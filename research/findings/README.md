@@ -39,3 +39,19 @@ Each of 64 new seeds supplied identical copies of a 128-unit network. One adapti
 All adaptive pairs shifted in the assigned direction. The mean adaptive shift exceeded the balanced control by 0.03880 on the unit activity scale (paired 95% bootstrap interval 0.03508–0.04252). The fixed twins had exactly matching traces. The adaptive strict reversal rate was 62.5% (95% Wilson interval 50.25%–73.33%), narrowly clearing the prespecified majority criterion. No ties or opposite-to-training reversals occurred. All seeds completed. There was substantial saturation: an average of 38.37% of the adaptive twins' weights reached their ceiling. The effect demonstrates that exposure can change which input evokes the larger response under this rule. Behavioral use of that difference remains untested.
 
 All 16 repository tests passed. A second invocation reproduced all four result files byte for byte. The two signed preferences for every seed and arm were reconstructed independently from the probe records. [Protocol and command](../../experiments/protocols/004.md) · [Per-pair outcomes](../../experiments/results/004/pairs.csv) · [Probe traces](../../experiments/results/004/probes.csv) · [Manifest](../../experiments/results/004/manifest.json)
+
+## Experiment 005 · How much of the familiar input is necessary?
+
+Across 64 fresh wiring seeds (288–351), each probe drove exactly eight units. We replaced zero to eight trained-group inputs with previously undriven inputs, balancing inclusion of every cell across rotations. Both twins received the same probes after separate activity resets. The readout excluded all 24 candidate input cells. Scores measure the shift toward the assigned training pattern after subtracting the balanced-exposure control. The protocol and analysis were committed at `a2ed91b` before collecting outcomes.
+
+| Familiar inputs retained | Mean preference effect | Interval adjusted across eight overlap levels |
+|---:|---:|---:|
+| 1 of 8 | +0.00528 | +0.00478 to +0.00578 |
+| 2 of 8 | +0.01054 | +0.00950 to +0.01156 |
+| 4 of 8 | +0.02090 | +0.01881 to +0.02304 |
+| 6 of 8 | +0.03111 | +0.02799 to +0.03447 |
+| 8 of 8 | +0.04120 | +0.03698 to +0.04583 |
+
+The primary four-input contrast passed its prespecified test (unadjusted paired 95% interval +0.01944 to +0.02237). Its estimate was 50.7% of the exact-pattern estimate. All eight nonzero levels had positive multiplicity-adjusted lower bounds. At zero overlap both alternatives used the identical C pattern, so their within-copy difference was exactly zero by design. The graded curve is compatible with contributions from individual trained inputs. Detecting sensitivity to combinations would require matching individual exposure while varying which inputs occur together.
+
+Fixed twins matched exactly on every probe. All seeds completed, with an average 35.9% of final weights at the cap in the single-pattern adaptive arm. All 18 repository tests passed. A separate run reproduced all five files byte for byte. All 1,728 arm-by-seed overlap contrasts were independently rebuilt from 44,160 mask-level responses. [Protocol and reproduction command](../../experiments/protocols/005.md) · [All overlap levels](../../experiments/results/005/summary.csv) · [Probe records](../../experiments/results/005/probes.csv) · [Manifest](../../experiments/results/005/manifest.json)
