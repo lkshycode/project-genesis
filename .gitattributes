@@ -12,3 +12,6 @@ genesis/simulation.py text eol=lf
 genesis/retention.py text eol=lf
 experiments/protocols/002.md text eol=lf
 experiments/results/002/** -text
+genesis/twins.py text eol=lf
+experiments/protocols/004.md text eol=lf
+experiments/results/004/** -text
