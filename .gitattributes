@@ -15,3 +15,6 @@ experiments/results/002/** -text
 genesis/twins.py text eol=lf
 experiments/protocols/004.md text eol=lf
 experiments/results/004/** -text
+genesis/overlap.py text eol=lf
+experiments/protocols/005.md text eol=lf
+experiments/results/005/** -text
