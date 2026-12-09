@@ -8,3 +8,7 @@ phase0/weight_assay.py -text
 phase0/replicate_intake.py -text
 experiments/protocols/003.md -text
 experiments/results/003/** -text
+genesis/simulation.py text eol=lf
+genesis/retention.py text eol=lf
+experiments/protocols/002.md text eol=lf
+experiments/results/002/** -text
