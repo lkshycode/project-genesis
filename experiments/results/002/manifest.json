@@ -1,0 +1,61 @@
+{
+  "protocol": "002",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "python": "3.12.10",
+  "bootstrap_seed": 917,
+  "resamples": 10000,
+  "summary": {
+    "primary": {
+      "mean": 0.033421205751923797,
+      "low": 0.02568056559822634,
+      "high": 0.0416173034738274,
+      "positive": 28
+    },
+    "gain_check": {
+      "mean": 0.036914844637635384,
+      "low": 0.030085187888667042,
+      "high": 0.043880389324581576,
+      "positive": 30
+    }
+  },
+  "supports_H001": true,
+  "hashes": {
+    "probes.csv": "0b26973fd6798ab3663fb62d25ebf46ad294a1ed17948981db6128399a2849e5",
+    "diagnostics.csv": "35c7300e1b171669453b96dc66a88b4c8e21cfda4e196bcd82e957a186275cef",
+    "seed_effects.csv": "71bcc3edd55a4637ec8b51f1b155ea22d37e462f4b4ecf9721a0c9c961a104fe",
+    "simulation.py": "b0dfcfc1fa5f003f637b180da741fe6b5cdba31d971c9bb7a5ffad039bc8ce57",
+    "retention.py": "7d7bd507242a443e28d9dab149d6aee4f6d5b74e85a41a7bdd511686e9403170",
+    "002.md": "4e949b390849461779e4e5d0661b306ee638e3b95ea53a58dc4f23965ab6fab2"
+  }
+}

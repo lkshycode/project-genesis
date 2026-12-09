@@ -6,7 +6,7 @@ GENESIS starts with seeded initial conditions and explicit developmental rules. 
 
 ## Research status
 
-Phase 0 is a completed, reproducible single-seed pilot of a simulated organism. All eight traces and the manifest matched a fresh replay byte for byte. The retention experiment is proposed. See the [evidence register](research/findings/README.md) for observations and limits.
+Phase 0 is a completed, reproducible single-seed pilot of a simulated organism. In a separate rate-network experiment, stimulus-specific responses survived an activity reset across 30 paired seeds. See the [evidence register](research/findings/README.md) for the controls, effect sizes and saturation measurements.
 
 The dense-network intake comparison was inconclusive on 64 fresh seeds. The [replication protocol and command](experiments/protocols/003.md) and [results](experiments/results/003/summary.csv) are available locally.
 
@@ -29,6 +29,6 @@ The CLI reports a synthetic smoke run. With the same seed, the adaptive and fixe
 | [Research framing](research/README.md) | Questions, hypotheses and scope |
 | [Literature](research/literature/README.md) | Published precedents and limits |
 | [Phase 0 pilot](phase0/README.md) | Completed single-seed run with four controls at each of two connectivity settings |
-| [Retention protocol](experiments/protocols/002.md) | Proposed controls, metrics and decision rule |
+| [Retention protocol](experiments/protocols/002.md) | Completed experiment, controls, reproduction command and decision rule |
 | [Journal](journal/2026-12-07.md) | Dated progress and decisions |
 | [Maintenance](CONTRIBUTING.md) | Evidence and publication workflow |
