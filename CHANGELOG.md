@@ -2,6 +2,8 @@
 
 ## 2026-12-09
 
+- Completed Experiment 004 on opposite training histories in identical rate-network twins, with fixed and equal-exposure controls, individual pair outcomes and replay verification.
+
 - Completed the stimulus retention test under a protocol committed before the run. Added probe traces, saturation diagnostics, contrasts for all 30 seeds and exact replay verification.
 
 ## 2026-12-08

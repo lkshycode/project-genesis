@@ -1,0 +1,127 @@
+{
+  "protocol": "004",
+  "python": "3.12.10",
+  "seeds": [
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287
+  ],
+  "summary": {
+    "arms": {
+      "adaptive": {
+        "categories": {
+          "aligned": 40,
+          "both_B": 12,
+          "both_A": 12
+        },
+        "mean_effect": 0.038174033697482214,
+        "reversal_fraction": 0.625,
+        "wilson": [
+          0.502503786840045,
+          0.7333401982117536
+        ]
+      },
+      "fixed": {
+        "categories": {
+          "both_A": 30,
+          "both_B": 34
+        },
+        "mean_effect": 0.0,
+        "reversal_fraction": 0.0,
+        "wilson": [
+          0,
+          0.05662405979280534
+        ]
+      },
+      "balanced": {
+        "categories": {
+          "both_A": 29,
+          "both_B": 35
+        },
+        "mean_effect": -0.0006293222132578622,
+        "reversal_fraction": 0.0,
+        "wilson": [
+          0,
+          0.05662405979280534
+        ]
+      }
+    },
+    "adaptive_minus_balanced": 0.03880335591074007,
+    "interval": [
+      0.03507603560276741,
+      0.042524234185691644
+    ],
+    "supports_shift": true,
+    "supports_majority": true
+  },
+  "hashes": {
+    "twins.py": "c6322842d847461bde1c9bc8feee28d1ebc84d4050cc87002dd4af73d544da2f",
+    "retention.py": "7d7bd507242a443e28d9dab149d6aee4f6d5b74e85a41a7bdd511686e9403170",
+    "simulation.py": "b0dfcfc1fa5f003f637b180da741fe6b5cdba31d971c9bb7a5ffad039bc8ce57",
+    "004.md": "c4bf2477879cf4f0f0abd4be55a1d5678a3d1a078e0d51159ee62fbb9487d51a",
+    "probes.csv": "a605e62bd365887c26d7819077f8a6034857cb0e443f07e7967a939b8f3c961f",
+    "endpoints.csv": "b21802772edf2525bae047305eaf8757e1f01e6d4501db3c8e2f89712f9448dd",
+    "pairs.csv": "b81167395d573e58550fb66075e87db9f781e0add27367d3150e0b6c8db07fb5"
+  }
+}

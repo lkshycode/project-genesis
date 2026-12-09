@@ -10,6 +10,8 @@ Phase 0 is a completed, reproducible single-seed pilot of a simulated organism. 
 
 The dense-network intake comparison was inconclusive on 64 fresh seeds. The [replication protocol and command](experiments/protocols/003.md) and [results](experiments/results/003/summary.csv) are available locally.
 
+In the rate-network twin experiment, opposite training histories produced opposite post-reset probe preferences in 40 of 64 initially identical adaptive pairs. Fixed and balanced-exposure controls produced zero such reversals. [Twin protocol and command](experiments/protocols/004.md) · [Paired outcomes](experiments/results/004/pairs.csv)
+
 ## Run locally
 
 For the embodied simulator, controls and reference outputs, follow the [Phase 0 instructions](phase0/README.md). The smaller fixed-topology smoke test below uses the standard library and Python 3.10 or later.

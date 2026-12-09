@@ -25,3 +25,17 @@ Across 30 paired seeds, each sparse 128-unit rate network received 20 exposures 
 The familiar-minus-novel difference increased by **0.03342** relative to the fixed-weight control (paired 95% bootstrap interval 0.02568–0.04162, positive in 28 of 30 seeds). It increased by **0.03691** relative to balanced exposure (0.03009–0.04388, positive in 30 of 30). Both lower bounds exceeded zero under the decision rule committed at `868c983`. The result supports a stimulus-specific trace in the weights under this particular co-activity update rule. The experiment measured network response only.
 
 Washout alone left substantial activity. The one-pattern adaptive arm ended washout at mean activity 0.873, and 67.25% of unit-steps reached the activity ceiling during washout. On average 40.24% of its final weights reached their cap. The explicit reset removed residual activity before probing. Ceiling effects and general amplification limit how broadly the result transfers. All seeds completed with finite, bounded states and weights. Python 3.12.10 reproduced the four output files byte for byte in a separate run. [Protocol and command](../../experiments/protocols/002.md) · [Probe records](../../experiments/results/002/probes.csv) · [Seed contrasts](../../experiments/results/002/seed_effects.csv) · [Stage diagnostics](../../experiments/results/002/diagnostics.csv) · [Manifest](../../experiments/results/002/manifest.json)
+
+## Experiment 004 · Do opposite experiences reverse twin preferences?
+
+Each of 64 new seeds supplied identical copies of a 128-unit network. One adaptive twin received A for 20 steps, the other received B. After washout and an independent activity reset for each probe, we measured the first five steps of activity in the 112 units outside both input groups. A preference means a higher mean response to one probe. A strict reversal requires both twins to prefer their own training pattern. The analysis and decision rules were fixed in commit `48074fb`.
+
+| Histories of each matched pair | Strict aligned reversals | Both preferred A | Both preferred B | Mean shift toward assigned pattern |
+|---|---:|---:|---:|---:|
+| Opposite single-pattern exposure, adaptive weights | 40/64 | 12 | 12 | +0.03817 |
+| Opposite single-pattern exposure, fixed weights | 0/64 | 30 | 34 | 0 |
+| Equal A/B exposure, opposite final channels, adaptive weights | 0/64 | 29 | 35 | −0.00063 |
+
+All adaptive pairs shifted in the assigned direction. The mean adaptive shift exceeded the balanced control by 0.03880 on the unit activity scale (paired 95% bootstrap interval 0.03508–0.04252). The fixed twins had exactly matching traces. The adaptive strict reversal rate was 62.5% (95% Wilson interval 50.25%–73.33%), narrowly clearing the prespecified majority criterion. No ties or opposite-to-training reversals occurred. All seeds completed. There was substantial saturation: an average of 38.37% of the adaptive twins' weights reached their ceiling. The effect demonstrates that exposure can change which input evokes the larger response under this rule. Behavioral use of that difference remains untested.
+
+All 16 repository tests passed. A second invocation reproduced all four result files byte for byte. The two signed preferences for every seed and arm were reconstructed independently from the probe records. [Protocol and command](../../experiments/protocols/004.md) · [Per-pair outcomes](../../experiments/results/004/pairs.csv) · [Probe traces](../../experiments/results/004/probes.csv) · [Manifest](../../experiments/results/004/manifest.json)
